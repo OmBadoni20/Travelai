@@ -5,11 +5,6 @@ and works like a real travel website (MakeMyTrip / Booking.com style) — flight
 hotels, packages, bookings, offers, profile — with an AI planner that plans and
 books complete trips through conversation.
 
-## Demo
-
-<!-- Add a screenshot here -->
-![App screenshot](screenshot.png)
-
 ## Features
 
 - **AI trip planner** — conversational agent that searches flights, hotels,
@@ -44,8 +39,6 @@ cp .env.example .env        # add your Gemini + Groq keys
 uvicorn app:app --reload    # open http://localhost:8000
 ```
 
-Get free API keys: [Gemini](https://aistudio.google.com/apikey) · [Groq](https://console.groq.com)
-
 Demo login: `om@example.com` / `demo1234` (or continue as guest)
 
 ## Project structure
@@ -65,4 +58,4 @@ Demo login: `om@example.com` / `demo1234` (or continue as guest)
 
 Bookings and payments are simulated (realistic mock data, generated PNRs and
 transaction IDs). Real booking/payment integration requires partner APIs and a
-payment gateway with KYC, which is out of scope for a portfolio project.
+payment gateway with KYC.
