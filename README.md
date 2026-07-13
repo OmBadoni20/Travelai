@@ -1,7 +1,7 @@
 # TravelAI — Multi-Agent Travel Booking Platform
 
 A full-stack travel booking web app powered by a multi-agent AI system. It looks
-and works like a real travel website (MakeMyTrip / Booking.com style) — flights,
+and works like a travel website — flights,
 hotels, packages, bookings, offers, profile — with an AI planner that plans and
 books complete trips through conversation.
 
